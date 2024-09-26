@@ -116,6 +116,8 @@ General structure of the chapter looks like the following example which contains
 
 Charts are created with `ggplot2` R package, however ready to use Clojure charting functions are defined in `fastmath.dev.ggplot` namespace.
 
+**NOTE** Please consult before introducing new chart type!
+
 ## Common options
 
 Most charts accept following common options:

@@ -54,7 +54,16 @@ Target folder is: `docs/clay`
 
 # Chapters
 
-General structure of the chapter looks like the following example which contains all elements used in documentation:
+General structure of the chapter looks like the following example which contains all elements used in documentation.
+
+Some remarks:
+
+* The reference chapter: https://generateme.github.io/fastmath/clay/special.html 
+* For examples use `utls/examples-note`
+* Use `utls/callout` for info/warning/note boxes
+* Use `{.callout-tip title="Defined functions"}` to list desribed functions
+* Pack charts into tables (max. 3 in a row)
+* Don't afraid to use math formulas
 
 ```clojure
 ^:kindly/hide-code

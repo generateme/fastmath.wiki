@@ -65,6 +65,7 @@ Some remarks:
 * Use `{.callout-tip title="Defined functions"}` to list desribed functions
 * Pack charts into tables (max. 3 in a row)
 * Don't afraid to use math formulas
+* You can add unit tests inside notebooks as desribed in: https://scicloj.github.io/clay/#test-generation
 
 ```clojure
 ^:kindly/hide-code

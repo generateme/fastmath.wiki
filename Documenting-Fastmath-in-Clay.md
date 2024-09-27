@@ -213,6 +213,7 @@ We use the following colors and palettes:
 * `color-light` - light blue
 * `palette-blue-0` - blue palette with first color set to `color-main`
 * `palette-blue-1` - only color-main, used for functions chart where lines have different styles (dotted/dashed) 
+* `:pals/ocean.ice` - palette used in function2d
 
 # API Reference
 

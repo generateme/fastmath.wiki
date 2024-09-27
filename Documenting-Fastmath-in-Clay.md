@@ -157,11 +157,11 @@ where options include:
 * `:color` - line color
 
 ```clojure
-(gg/->file (gg/function m/tan {:x [m/-TWO_PI m/TWO_PI]
-                               :title "tan(x)"
-                               :ylab "y=tan(x)"
-                               :ylim [-2 2] ;; we need to limit y axis
-                               :steps 500}))
+(gg/function m/tan {:x [m/-TWO_PI m/TWO_PI]
+                    :title "tan(x)"
+                    :ylab "y=tan(x)"
+                    :ylim [-2 2] ;; we need to limit y axis
+                    :steps 500})
 ```
 ![img](https://github.com/user-attachments/assets/2163598b-349b-4f74-a6ec-bca51b356ad5)
 
@@ -197,13 +197,36 @@ To show some minor variants or background functions use `palette-blue-0`
 ![img](https://github.com/user-attachments/assets/cc0cb2f0-4938-439c-9251-ad7bed872d53)
 
 
-## Funtion 2d
+## Function 2d
+
+```clojure
+(gg/function2d (fn [[x y]] (m/sin (m/* x (m/cos y)))) {:x [m/-TWO_PI m/TWO_PI]
+                                                      :y [m/-TWO_PI m/TWO_PI]
+                                                      :title "sin(x*cos(y))"
+                                                      :legend-name "value"})
+```
+![img](https://github.com/user-attachments/assets/c33f2911-a6a7-40b6-bbc0-abb4aa55cf32)
 
 ## Lollipop
 
 ## Line
 
 ## Scatter
+
+```clojure
+(let [xs (repeatedly 2000 r/grand)
+      ys (map (fn [x] (+ (r/grand (+ 0.1 (* x 0.5))) (m/sin (* 2 x)))) xs)]
+  (gg/scatter xs ys {:title "Scatter"}))
+```
+
+![img](https://github.com/user-attachments/assets/5970a625-ab19-44f6-b31e-07019796ce09)
+
+```clojure
+(let [xy (take 1000 (r/sequence-generator :r2 2))]
+  (gg/scatter xy nil {:title "R2 low-discrepancy sequence generator"}))
+```
+
+![img](https://github.com/user-attachments/assets/32e07f80-c3ff-4ab9-b065-7d8bc495a86a)
 
 ## Colors and palettes
 

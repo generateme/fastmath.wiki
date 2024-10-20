@@ -28,6 +28,10 @@ install.packages(c("tidyverse","svglite","paletteer"), dependencies=T)
 install.packages("Rserve",,"http://rforge.net")
 ```
 
+#### Problems
+
+* When you hit the problem with connecting to R (there can be a case on MacOS and when using Calva) please start the REPL manualy and jack into it. 
+
 # Goals
 
 By creating a documentation in Clay, we want to:
